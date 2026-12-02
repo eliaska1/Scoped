@@ -1,13 +1,5 @@
 assignments = {
-  "ME 103 F26": [
-    {
-      "title": "ME 103 F26 - Homework Assignment #7",
-      "course": "ME 103 F26",
-      "dueDate": "2026-12-02T23:59:00",
-      "link": "https://www.gradescope.com/courses/1417610",
-      "submitted": false
-    }
-  ],
+  "ME 103 F26": [],
   "ME 151A F26": [
     {
       "title": "HW #7",
